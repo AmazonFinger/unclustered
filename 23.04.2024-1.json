@@ -1,0 +1,25 @@
+{
+    "name": "Phillip Murphy",
+    "age": 21,
+    "address": {
+        "street": "Tiffany Forks",
+        "city": "Jenniferbury",
+        "state": "Arkansas",
+        "zip": "60017"
+    },
+    "contact": {
+        "phone": "9152738357",
+        "servicePhone": "800691372"
+    },
+    "birthday": "2004-25-07",
+    "ip": "201.1.194.45",
+    "foo": "bar",
+    "profile": {
+        "about": "Wonder yeah town relate agency. Tell goal before person stay.\nStart first discussion option raise century. Religious case forget. Sound nothing pretty able season.",
+        "bio": "Total everything fine. Allow floor sort test choice sister increase situation. Tree boy senior election performance. Three various surface still wide first."
+    },
+    "currency": [
+        "LSL",
+        "Lesotho loti"
+    ]
+}
