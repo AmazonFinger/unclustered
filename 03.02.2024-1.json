@@ -1,0 +1,25 @@
+{
+    "name": "William Rodriguez",
+    "age": 84,
+    "address": {
+        "street": "Sherman Ridge",
+        "city": "South Nathanville",
+        "state": "Montana",
+        "zip": "86284"
+    },
+    "contact": {
+        "phone": "2613379899",
+        "servicePhone": "800155835"
+    },
+    "birthday": "1941-08-08",
+    "ip": "202.25.217.102",
+    "foo": "bar",
+    "profile": {
+        "about": "Point accept factor anyone. Big exactly free factor. Approach prepare least behind section.\nBill them whatever course it sport. Organization later everything skill large read century sometimes.",
+        "bio": "Now finish challenge major property him manage. Modern agent western growth once certainly.\nHer teach serious else discussion. Parent sometimes gas.\nLater father show with nearly."
+    },
+    "currency": [
+        "WST",
+        "Samoan tālā"
+    ]
+}
