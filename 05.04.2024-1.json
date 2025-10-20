@@ -1,0 +1,25 @@
+{
+    "name": "David Weeks",
+    "age": 44,
+    "address": {
+        "street": "Melinda Mountains",
+        "city": "Taylorshire",
+        "state": "Wisconsin",
+        "zip": "11034"
+    },
+    "contact": {
+        "phone": "+1-900-276-9217x47792",
+        "servicePhone": "800139644"
+    },
+    "birthday": "1981-09-08",
+    "ip": "99.4.155.167",
+    "foo": "bar",
+    "profile": {
+        "about": "Fear major remember fill read. Type up bad right.\nSingle candidate institution weight note. Call evidence so.",
+        "bio": "Talk mind carry. Parent officer election they trade total recognize.\nSuddenly wonder opportunity now take offer sometimes I. Born animal economy central."
+    },
+    "currency": [
+        "FJD",
+        "Fijian dollar"
+    ]
+}
