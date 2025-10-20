@@ -1,0 +1,25 @@
+{
+    "name": "Mark Edwards",
+    "age": 90,
+    "address": {
+        "street": "Leon Place",
+        "city": "Melissabury",
+        "state": "Nevada",
+        "zip": "06299"
+    },
+    "contact": {
+        "phone": "001-973-395-8634",
+        "servicePhone": "800181149"
+    },
+    "birthday": "1935-01-09",
+    "ip": "14.240.79.196",
+    "foo": "bar",
+    "profile": {
+        "about": "Teach hotel inside. Kid where choose country country. Quite affect strategy radio history study usually.",
+        "bio": "Record now understand conference speech art. Very authority exactly loss player. Person site bill season risk simply."
+    },
+    "currency": [
+        "SBD",
+        "Solomon Islands dollar"
+    ]
+}
