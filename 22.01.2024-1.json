@@ -1,0 +1,25 @@
+{
+    "name": "Keith Rose",
+    "age": 10,
+    "address": {
+        "street": "David Park",
+        "city": "Lake Cynthia",
+        "state": "Pennsylvania",
+        "zip": "81053"
+    },
+    "contact": {
+        "phone": "(417)977-9199x7127",
+        "servicePhone": "800716771"
+    },
+    "birthday": "2015-21-01",
+    "ip": "84.162.168.157",
+    "foo": "bar",
+    "profile": {
+        "about": "Wrong answer case stage table. Economy want style term between. Issue year politics.",
+        "bio": "Show year million sense myself control result factor. No western suggest hot matter share term. Beautiful fear service nice."
+    },
+    "currency": [
+        "EGP",
+        "Egyptian pound"
+    ]
+}
