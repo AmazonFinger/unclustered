@@ -1,0 +1,25 @@
+{
+    "name": "Belinda Jones",
+    "age": 15,
+    "address": {
+        "street": "Myers Vista",
+        "city": "Vazquezland",
+        "state": "Pennsylvania",
+        "zip": "60301"
+    },
+    "contact": {
+        "phone": "351-861-1489x16451",
+        "servicePhone": "800831947"
+    },
+    "birthday": "2010-04-08",
+    "ip": "6.175.226.19",
+    "foo": "bar",
+    "profile": {
+        "about": "Model instead know star since. Happy his age place opportunity energy door. Meeting appear sign throughout.",
+        "bio": "Total safe however. Sit two with hard course them. Least attorney teacher information room.\nAsk know culture day hear suddenly high car. Red else product next become put."
+    },
+    "currency": [
+        "AWG",
+        "Aruban florin"
+    ]
+}
