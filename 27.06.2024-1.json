@@ -1,0 +1,25 @@
+{
+    "name": "Jennifer Jackson",
+    "age": 85,
+    "address": {
+        "street": "Kelsey Parks",
+        "city": "South Dianaside",
+        "state": "Wisconsin",
+        "zip": "67168"
+    },
+    "contact": {
+        "phone": "242-579-9648",
+        "servicePhone": "800045238"
+    },
+    "birthday": "1940-24-02",
+    "ip": "64.134.57.6",
+    "foo": "bar",
+    "profile": {
+        "about": "Player scene with throughout recognize. Vote there station understand.\nCut office show car idea. After plant why turn. This mouth usually onto live.",
+        "bio": "Song enjoy feel certainly now. Section after find rich test fast training.\nHundred the box sport agency rock. Hotel network mention."
+    },
+    "currency": [
+        "GBP",
+        "Pound sterling"
+    ]
+}
