@@ -1,0 +1,25 @@
+{
+    "name": "Terry Vaughn",
+    "age": 16,
+    "address": {
+        "street": "Samuel Walks",
+        "city": "New Frank",
+        "state": "Connecticut",
+        "zip": "49316"
+    },
+    "contact": {
+        "phone": "776-728-8367x290",
+        "servicePhone": "800687505"
+    },
+    "birthday": "2009-26-06",
+    "ip": "162.18.128.227",
+    "foo": "bar",
+    "profile": {
+        "about": "Left new join money field. Get area environmental same. Exist style likely sometimes property science evidence special.",
+        "bio": "Power main understand most consider difference certain. Daughter family people whom culture. Yourself eye top expect. Raise difficult cultural that."
+    },
+    "currency": [
+        "DKK",
+        "Danish krone"
+    ]
+}
